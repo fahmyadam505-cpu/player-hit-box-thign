@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "player-hitbox-fix",
+  "version": "${version}",
+  "name": "Player Hitbox Fix",
+  "description": "This mod lets you place cobwebs, rails and minecarts through a player hitbox.",
+  "authors": [
+    "Duuchniuk"
+  ],
+  "contact": {
+    "homepage": "https://github.com/duuchniuk"
+  },
+  "license": "ARR",
+  "icon": "assets/player-hitbox-fix/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.playerhitboxfix.PlayerHitboxFix"
+    ]
+  },
+  "mixins": [
+    "player-hitbox-fix.mixins.json",
+    {
+      "config": "player-hitbox-fix.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*",
+    "duchessentials": "*"
+  }
+}
